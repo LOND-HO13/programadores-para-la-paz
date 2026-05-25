@@ -1,0 +1,12 @@
+Pregunta 4 — Reflexión de la semana
+En un texto de 8 a 10 líneas, responde:
+
+¿Qué relación encuentras entre el uso responsable de la información en internet, la participación ciudadana y la organización del trabajo 
+técnico con herramientas como Git?
+
+R// El uso responsable de la información en internet es importante porque permite compartir datos confiables y evitar la desinformación. 
+Esto se relaciona con la participación ciudadana, ya que una persona bien informada puede opinar, tomar decisiones y participar de manera más 
+consciente en su comunidad. También se conecta con el trabajo técnico, porque herramientas como Git ayudan a organizar, controlar y revisar los 
+cambios en un proyecto. Así como en internet debemos verificar la información antes de compartirla, en Git debemos revisar los cambios antes de 
+publicarlos o unirlos al trabajo de otros. Ambas acciones requieren responsabilidad, orden y ética. Por eso, la ciudadanía digital y el trabajo 
+técnico tienen en común el buen uso de la información y la colaboración responsable.
